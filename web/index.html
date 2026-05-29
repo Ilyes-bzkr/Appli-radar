@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Appli-radar — Présence WiFi</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="scene"></div>
+
+  <div id="hud">
+    <div class="hud-title">APPLI-RADAR <span class="sub">présence · WiFi</span></div>
+    <div class="state-block">
+      <div id="state-badge" class="badge calib">CALIBRATION…</div>
+      <div class="meter"><div id="activity-bar"></div></div>
+      <div class="meter-label">Intensité du mouvement <span id="activity-val">0</span>%</div>
+      <canvas id="spark" width="216" height="40"></canvas>
+    </div>
+    <ul class="stats">
+      <li>Signal WiFi <b id="rssi">—</b> dBm</li>
+      <li>Ligne de base <b id="baseline">—</b> dBm</li>
+      <li>Bruit <b id="noise">—</b> dBm</li>
+      <li id="sniff-row" class="hidden">Appareils sniffés <b id="sniffed">0</b></li>
+    </ul>
+  </div>
+
+  <div id="warning">
+    Détection de <b>mouvement</b> par perturbation du signal WiFi. Une seule mesure (RSSI) →
+    <b>ni position exacte, ni nombre de personnes, ni murs</b>. La silhouette est <b>symbolique</b>
+    (placement indicatif), pas une géolocalisation.
+  </div>
+
+  <div id="conn" class="offline">hors-ligne</div>
+
+  <script type="module" src="radar.js"></script>
+</body>
+</html>

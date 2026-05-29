@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "radar",
+      "runtimeExecutable": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/debug/radar",
+      "runtimeArgs": ["--port", "8787", "--webroot", "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/web"],
+      "port": 8787,
+      "autoPort": false
+    }
+  ]
+}

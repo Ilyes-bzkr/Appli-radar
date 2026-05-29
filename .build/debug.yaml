@@ -1,0 +1,81 @@
+client:
+  name: basic
+  file-system: device-agnostic
+tools: {}
+targets:
+  "PackageStructure": ["<PackageStructure>"]
+  "main": ["<radar-x86_64-apple-macosx15.0-debug.exe>","<radar-x86_64-apple-macosx15.0-debug.module>"]
+  "radar-x86_64-apple-macosx15.0-debug.exe": ["<radar-x86_64-apple-macosx15.0-debug.exe>"]
+  "radar-x86_64-apple-macosx15.0-debug.module": ["<radar-x86_64-apple-macosx15.0-debug.module>"]
+  "test": ["<radar-x86_64-apple-macosx15.0-debug.exe>","<radar-x86_64-apple-macosx15.0-debug.module>"]
+default: "main"
+nodes:
+  "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+  "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar":
+    is-mutated: true
+commands:
+  "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar-entitlement.plist":
+    tool: write-auxiliary-file
+    inputs: ["<entitlement-plist>","<com.apple.security.get-task-allow>"]
+    outputs: ["/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar-entitlement.plist"]
+    description: "Write auxiliary file /Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar-entitlement.plist"
+
+  "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/DeviceSniffer.swift","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/HTTPServer.swift","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/MotionDetector.swift","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/RSSISampler.swift","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/RadarState.swift","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/main.swift"]
+    outputs: ["/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/sources"]
+    description: "Write auxiliary file /Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/sources"
+
+  "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.product/Objects.LinkFileList":
+    tool: write-auxiliary-file
+    inputs: ["<link-file-list>","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/DeviceSniffer.swift.o","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/HTTPServer.swift.o","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/MotionDetector.swift.o","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/RSSISampler.swift.o","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/RadarState.swift.o","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/main.swift.o"]
+    outputs: ["/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.product/Objects.LinkFileList"]
+    description: "Write auxiliary file /Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.product/Objects.LinkFileList"
+
+  "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt":
+    tool: write-auxiliary-file
+    inputs: ["<swift-get-version>","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"]
+    outputs: ["/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"]
+    always-out-of-date: "true"
+    description: "Write auxiliary file /Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+
+  "<radar-x86_64-apple-macosx15.0-debug.exe>":
+    tool: phony
+    inputs: ["<radar-x86_64-apple-macosx15.0-debug.exe-CodeSigning>"]
+    outputs: ["<radar-x86_64-apple-macosx15.0-debug.exe>"]
+
+  "<radar-x86_64-apple-macosx15.0-debug.module>":
+    tool: phony
+    inputs: ["/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/DeviceSniffer.swift.o","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/HTTPServer.swift.o","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/MotionDetector.swift.o","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/RSSISampler.swift.o","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/RadarState.swift.o","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/main.swift.o","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/Modules/radar.swiftmodule"]
+    outputs: ["<radar-x86_64-apple-macosx15.0-debug.module>"]
+
+  "C.radar-x86_64-apple-macosx15.0-debug.exe":
+    tool: shell
+    inputs: ["/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/DeviceSniffer.swift.o","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/HTTPServer.swift.o","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/MotionDetector.swift.o","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/RSSISampler.swift.o","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/RadarState.swift.o","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/main.swift.o","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.product/Objects.LinkFileList"]
+    outputs: ["/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar"]
+    description: "Linking ./.build/x86_64-apple-macosx/debug/radar"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-L","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug","-o","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar","-module-name","radar","-Xlinker","-no_warn_duplicate_libraries","-emit-executable","-Xlinker","-alias","-Xlinker","_radar_main","-Xlinker","_main","-Xlinker","-rpath","-Xlinker","@loader_path","@/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.product/Objects.LinkFileList","-Xlinker","-rpath","-Xlinker","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-6.2/macosx","-target","x86_64-apple-macosx12.0","-framework","CoreWLAN","-framework","Network","-Xlinker","-add_ast_path","-Xlinker","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/Modules/radar.swiftmodule","-plugin-path","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g"]
+
+  "C.radar-x86_64-apple-macosx15.0-debug.exe-entitlements":
+    tool: shell
+    inputs: ["/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar-entitlement.plist"]
+    outputs: ["<radar-x86_64-apple-macosx15.0-debug.exe-CodeSigning>"]
+    description: "Applying debug entitlements to ./.build/x86_64-apple-macosx/debug/radar"
+    args: ["codesign","--force","--sign","-","--entitlements","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar-entitlement.plist","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar"]
+
+  "C.radar-x86_64-apple-macosx15.0-debug.module":
+    tool: shell
+    inputs: ["/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/DeviceSniffer.swift","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/HTTPServer.swift","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/MotionDetector.swift","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/RSSISampler.swift","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/RadarState.swift","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/main.swift","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/sources"]
+    outputs: ["/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/DeviceSniffer.swift.o","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/HTTPServer.swift.o","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/MotionDetector.swift.o","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/RSSISampler.swift.o","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/RadarState.swift.o","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/main.swift.o","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/Modules/radar.swiftmodule"]
+    description: "Compiling Swift Module 'radar' (6 sources)"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-module-name","radar","-emit-dependencies","-emit-module","-emit-module-path","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/Modules/radar.swiftmodule","-output-file-map","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/output-file-map.json","-incremental","-c","@/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/sources","-I","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/Modules","-target","x86_64-apple-macosx12.0","-incremental","-enable-batch-mode","-serialize-diagnostics","-index-store-path","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/index/store","-Onone","-enable-testing","-j8","-DSWIFT_PACKAGE","-DDEBUG","-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE","-module-cache-path","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/ModuleCache","-parseable-output","-Xfrontend","-entry-point-function-name","-Xfrontend","radar_main","-swift-version","5","-plugin-path","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g","-Xcc","-isysroot","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-Xcc","-fPIC","-Xcc","-g"]
+
+  "PackageStructure":
+    tool: package-structure-tool
+    inputs: ["/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Package.swift","/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Package.resolved"]
+    outputs: ["<PackageStructure>"]
+    description: "Planning build"
+    allow-missing-inputs: true
+

@@ -1,0 +1,47 @@
+{
+  "": {
+    "swift-dependencies": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/master.swiftdeps"
+  },
+  "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/DeviceSniffer.swift": {
+    "dependencies": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/DeviceSniffer.d",
+    "object": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/DeviceSniffer.swift.o",
+    "swiftmodule": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/DeviceSniffer~partial.swiftmodule",
+    "swift-dependencies": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/DeviceSniffer.swiftdeps",
+    "diagnostics": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/DeviceSniffer.dia"
+  },
+  "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/HTTPServer.swift": {
+    "dependencies": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/HTTPServer.d",
+    "object": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/HTTPServer.swift.o",
+    "swiftmodule": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/HTTPServer~partial.swiftmodule",
+    "swift-dependencies": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/HTTPServer.swiftdeps",
+    "diagnostics": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/HTTPServer.dia"
+  },
+  "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/MotionDetector.swift": {
+    "dependencies": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/MotionDetector.d",
+    "object": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/MotionDetector.swift.o",
+    "swiftmodule": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/MotionDetector~partial.swiftmodule",
+    "swift-dependencies": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/MotionDetector.swiftdeps",
+    "diagnostics": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/MotionDetector.dia"
+  },
+  "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/RSSISampler.swift": {
+    "dependencies": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/RSSISampler.d",
+    "object": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/RSSISampler.swift.o",
+    "swiftmodule": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/RSSISampler~partial.swiftmodule",
+    "swift-dependencies": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/RSSISampler.swiftdeps",
+    "diagnostics": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/RSSISampler.dia"
+  },
+  "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/RadarState.swift": {
+    "dependencies": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/RadarState.d",
+    "object": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/RadarState.swift.o",
+    "swiftmodule": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/RadarState~partial.swiftmodule",
+    "swift-dependencies": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/RadarState.swiftdeps",
+    "diagnostics": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/RadarState.dia"
+  },
+  "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/main.swift": {
+    "dependencies": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/main.d",
+    "object": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/main.swift.o",
+    "swiftmodule": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/main.swiftdeps",
+    "diagnostics": "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/main.dia"
+  }
+}

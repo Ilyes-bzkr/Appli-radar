@@ -1,0 +1,352 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.radar-x86_64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/sources",
+      "importPath" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/DeviceSniffer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/HTTPServer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/MotionDetector.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/RSSISampler.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/RadarState.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/main.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "radar",
+      "moduleOutputPath" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/Modules/radar.swiftmodule",
+      "objects" : [
+        "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/DeviceSniffer.swift.o",
+        "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/HTTPServer.swift.o",
+        "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/MotionDetector.swift.o",
+        "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/RSSISampler.swift.o",
+        "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/RadarState.swift.o",
+        "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/main.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "x86_64-apple-macosx12.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "radar_main",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g"
+      ],
+      "outputFileMapPath" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/DeviceSniffer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/HTTPServer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/MotionDetector.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/RSSISampler.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/RadarState.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/main.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/Modules/radar.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/DeviceSniffer.swift",
+        "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/HTTPServer.swift",
+        "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/MotionDetector.swift",
+        "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/RSSISampler.swift",
+        "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/RadarState.swift",
+        "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/main.swift"
+      ],
+      "tempsPath" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "radar" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "radar",
+      "-c",
+      "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/DeviceSniffer.swift",
+      "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/HTTPServer.swift",
+      "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/MotionDetector.swift",
+      "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/RSSISampler.swift",
+      "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/RadarState.swift",
+      "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/main.swift",
+      "-I",
+      "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/Modules",
+      "-target",
+      "x86_64-apple-macosx12.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "radar_main",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "radar" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar-entitlement.plist"
+    },
+    "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/DeviceSniffer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/HTTPServer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/MotionDetector.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/RSSISampler.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/RadarState.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/Sources/radar/main.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/sources"
+    },
+    "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/DeviceSniffer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/HTTPServer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/MotionDetector.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/RSSISampler.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/RadarState.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.build/main.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/radar.product/Objects.LinkFileList"
+    },
+    "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/ilyesbouzekri/Documents/GitHub/Appli-radar/.build/x86_64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}
